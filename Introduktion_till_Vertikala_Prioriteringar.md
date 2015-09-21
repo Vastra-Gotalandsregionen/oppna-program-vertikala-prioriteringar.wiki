@@ -5,54 +5,54 @@
 
 https://oppna-program-vertikala-prioriteringar.googlecode.com/svn/wiki/images/start-screen.png
 
-Vertikala Prioriteringar ?r en webbapplikation som ska st?dja Medicinska prioriteringar inom v?rden. Sektorsr?den, sakkunniga inom avgr?nsade v?rdomr?den (exempelvis infektion eller Barn- ungdompsykiatri), som utf?r prioriteringarna kan logga in p? portalen och l?gga till/?ndra/publicera prioriteringsunderlagen. 
+Vertikala Prioriteringar är en webbapplikation som ska stödja Medicinska prioriteringar inom vården. Sektorsråden, sakkunniga inom avgränsade vårdområden (exempelvis infektion eller Barn- ungdompsykiatri), som utför prioriteringarna kan logga in på portalen och lägga till/ändra/publicera prioriteringsunderlagen. 
 
-Ett arbetsfl?de g?r det m?jligt att dela upp ansvaret, en mindre grupp kan l?gga in f?rslag p? ?ndring i systemet som sedan godk?nns f?r publicering gemensamt i sektorsr?det. Publicering inneb?r att dokumentationen m?rks som godk?nd, att uppgifterna bed?mts som fullst?ndiga. Efter det kan ?ven anv?ndare utan specifika r?ttigheter till systemet g? in och l?sa materialet.
+Ett arbetsflöde gör det möjligt att dela upp ansvaret, en mindre grupp kan lägga in förslag på ändring i systemet som sedan godkänns för publicering gemensamt i sektorsrådet. Publicering innebär att dokumentationen märks som godkänd, att uppgifterna bedömts som fullständiga. Efter det kan även användare utan specifika rättigheter till systemet gå in och läsa materialet.
 
-Anv?ndarnas r?ttigheter och deras medlemskap till vissa prioriteringsr?d styr vilken data de kan se och ?ndra i systemet. Administrationen av anv?ndare sk?ts av administrat?rer genom gui:t i applikationen.
+Användarnas rättigheter och deras medlemskap till vissa prioriteringsråd styr vilken data de kan se och ändra i systemet. Administrationen av användare sköts av administratörer genom gui:t i applikationen.
 
 # Medicinska prioriteringar 
-Prioriteringar inom en viss medicinsk specialitet, till exempel val av behandling f?r en enskild patient eller att behandla en patient f?re en annan kallas vertikala medicinska prioriteringar. Dessa prioriteringar g?rs av personalen i h?lso- och sjukv?rden.
+Prioriteringar inom en viss medicinsk specialitet, till exempel val av behandling för en enskild patient eller att behandla en patient före en annan kallas vertikala medicinska prioriteringar. Dessa prioriteringar görs av personalen i hälso- och sjukvården.
 
-I V?stra G?talandsregionen har de medicinska sektorsr?den utarbetat prioriteringar inom de medicinska specialiteterna. Detta har gjorts p? ett systematiskt s?tt utifr?n samma grundl?ggande principer. Dessa medicinska prioriteringar har b?rjat till?mpas i v?rden.
+I Västra Götalandsregionen har de medicinska sektorsråden utarbetat prioriteringar inom de medicinska specialiteterna. Detta har gjorts på ett systematiskt sätt utifrån samma grundläggande principer. Dessa medicinska prioriteringar har börjat tillämpas i vården.
 
-Riksdagens fyra prioriteringsgrunder och den etiska plattformen ligger till grund f?r arbetet. Ut?ver detta ing?r f?ljande uppgifter och principer i de medicinska prioriteringarna.
+Riksdagens fyra prioriteringsgrunder och den etiska plattformen ligger till grund för arbetet. Utöver detta ingår följande uppgifter och principer i de medicinska prioriteringarna.
 
 ## Symtom/diagnos 
-  * Angel?genhetsgrad utifr?n patientens tillst?nd
-  * Typ av ?tg?rd, till exempel operation eller medicinsk behandling
-  * ?tg?rdens effekt, nytta och eventuell risk f?r patienten
-  * Evidens; vetenskapliga bel?gg f?r effekt
-  * ?tg?rdens nytta i relation till kostnaden; h?lsoekonomisk v?rdering
-  * Medicinsk acceptabel v?ntetid (antal veckor) till bes?k eller behandling
-  * V?rdniv? - egenv?rd, prim?rv?rd, l?nssjukv?rd, h?gspecialsiserad v?rd
+  * Angelägenhetsgrad utifrån patientens tillstånd
+  * Typ av åtgärd, till exempel operation eller medicinsk behandling
+  * Åtgärdens effekt, nytta och eventuell risk för patienten
+  * Evidens; vetenskapliga belägg för effekt
+  * Åtgärdens nytta i relation till kostnaden; hälsoekonomisk värdering
+  * Medicinsk acceptabel väntetid (antal veckor) till besök eller behandling
+  * Vårdnivå - egenvård, primärvård, länssjukvård, högspecialsiserad vård
 
-Resultatet av denna process ?r f?rteckningar d?r respektive medicinsk specialitet har dokumenterat sina prioriteringar. Klicka i det gr? f?ltet till v?nster f?r prioriteringarna inom varje medicinsk specialitet.
+Resultatet av denna process är förteckningar där respektive medicinsk specialitet har dokumenterat sina prioriteringar. Klicka i det grå fältet till vänster för prioriteringarna inom varje medicinsk specialitet.
 
 
-# Teknisk ?versikt 
-Vertikala prioriteringar ?r implementerad som en webbapplikation med hj?lp av Spring MVC. Anv?ndargr?nssnittet ?r utvecklat f?r att fungera i de senare versionerna av Chrome, Firefox och Internet Explorer samt i Internet Explorer 7 (som f?r n?rvarande ?r standard i m?lorganisationen). 
+# Teknisk översikt 
+Vertikala prioriteringar är implementerad som en webbapplikation med hjälp av Spring MVC. Användargränssnittet är utvecklat för att fungera i de senare versionerna av Chrome, Firefox och Internet Explorer samt i Internet Explorer 7 (som för närvarande är standard i målorganisationen). 
 
-I enlighet med ?vriga webb-baserade system inom VGR ?r inte VP beroende av att anv?ndaren har JavaScript p?slaget. Gr?nssnittet tillf?rs extra funktionalitet om man har det p? men det ?r inte n?dv?ndigt f?r att kunna s?ka och se den inlagda informationen. Skriptkod som finns baseras p? Javascript-ramverket YUI3, vilket borgar f?r att koden ska kunna k?ras i flera olika webbl?sarimplementationer. 
+I enlighet med övriga webb-baserade system inom VGR är inte VP beroende av att användaren har JavaScript påslaget. Gränssnittet tillförs extra funktionalitet om man har det på men det är inte nödvändigt för att kunna söka och se den inlagda informationen. Skriptkod som finns baseras på Javascript-ramverket YUI3, vilket borgar för att koden ska kunna köras i flera olika webbläsarimplementationer. 
 
-Applikationen k?rs i en Apache Tomcat webbserver. Inga specifika beroenden finns till denna driftmilj?. Applikationen kan f?rmodligen k?ras i vilken annan Java/Webb-milj? som helst.
+Applikationen körs i en Apache Tomcat webbserver. Inga specifika beroenden finns till denna driftmiljö. Applikationen kan förmodligen köras i vilken annan Java/Webb-miljö som helst.
 
-Inmatad data lagras i en relationsdatabas. I nul?get drivs b?de utvecklingsmaskiner och skarp milj? av PostgreSQL installationer. Anslutning till databasen g?rs med Hibernate och JPA som programmeringsinterface. Alla fr?gor som skickas ifr?n applikationen har gjorts i JPQL. De h?r ramverken och standarderna g?r det l?tt att byta databassystem i framtiden.
+Inmatad data lagras i en relationsdatabas. I nuläget drivs både utvecklingsmaskiner och skarp miljö av PostgreSQL installationer. Anslutning till databasen görs med Hibernate och JPA som programmeringsinterface. Alla frågor som skickas ifrån applikationen har gjorts i JPQL. De här ramverken och standarderna gör det lätt att byta databassystem i framtiden.
 
 ## Starta en egen VP-server 
-F?r att starta en egen instans av Vertikala Prioriteringar genomf?r steg 0-4 nedan:
-  0, Ladda hem k?llkod.
-Anv?nd en subversionklient f?r att ladda ned k?llkoden lokalt. Se 'Source'-fliken p? projektets sida.
+För att starta en egen instans av Vertikala Prioriteringar genomför steg 0-4 nedan:
+  0, Ladda hem källkod.
+Använd en subversionklient för att ladda ned källkoden lokalt. Se 'Source'-fliken på projektets sida.
   1, Konfigurera databaskoppling.
-Skapa/?ndra properties-filerna security.properties och datasource.properties under biblioteket
+Skapa/ändra properties-filerna security.properties och datasource.properties under biblioteket
 /oppna-program-vertikala-prioriteringar\trunk\core-bc\modules\web\src\main\resources\
-'security.properties' inneh?ller l?senord och anv?ndare f?r anslutningen till databasen. 
+'security.properties' innehåller lösenord och användare för anslutningen till databasen. 
 <code>
 database.user=scott
 database.password=tiger
 </code>
 Exempelvis.
-'datasource.properties' h?ller andra uppgifter om databaskopplingen och konfiguration av Hibernate och JPA. 
+'datasource.properties' håller andra uppgifter om databaskopplingen och konfiguration av Hibernate och JPA. 
 
 <code>
 database.driver=org.postgresql.Driver
@@ -62,18 +62,18 @@ hibernate.vendor.generateDdl=true
 hibernate.vendor.databasePlatform=org.hibernate.dialect.PostgreSQLDialect
 hibernate.vendor.database=POSTGRESQL
 </code>
-(Exemplet ?r f?r en databas som k?rs med PostgreSQL RDBMS)
+(Exemplet är för en databas som körs med PostgreSQL RDBMS)
 
-F?rsta g?ngen som applikationen k?rs mot databasen ?r det viktigt att nyckel/v?rde hibernate.vendor.generateDdl=true ?r med. Inst?llningen f?r Hibernate att automatiskt skapa upp databasens tabeller och relationer.
+Första gången som applikationen körs mot databasen är det viktigt att nyckel/värde hibernate.vendor.generateDdl=true är med. Inställningen får Hibernate att automatiskt skapa upp databasens tabeller och relationer.
 
   2, Bygg projektet.
-Anv?nd Maven-kommando <code> mvn clean install -Pprod </code>.
+Använd Maven-kommando <code> mvn clean install -Pprod </code>.
 
-  3, Tillf?r JDBC-implementation till driftmilj?n.
-Kopiera in JAR-fil som h?ller databasens JDBC-klasser under webbserverns milj?bibliotek. I Apache Tomcat ?r detta  [ APACHE_HOME ]  ( APACHE_HOME ) /lib (detta f?r att inte binda applikationsbygget i sig sj?lvt h?rt mot en specifik drivrutin). 
+  3, Tillför JDBC-implementation till driftmiljön.
+Kopiera in JAR-fil som håller databasens JDBC-klasser under webbserverns miljöbibliotek. I Apache Tomcat är detta  [ APACHE_HOME ]  ( APACHE_HOME ) /lib (detta för att inte binda applikationsbygget i sig självt hårt mot en specifik drivrutin). 
  
-  4, Drifts?ttning.
-Drifts?tt war-filen som byggdes i steg 2. I Apache Tomcat kopieras filen in under webbapps-katalogen.
+  4, Driftsättning.
+Driftsätt war-filen som byggdes i steg 2. I Apache Tomcat kopieras filen in under webbapps-katalogen.
 
 ## Databas-schema 
 https://oppna-program-vertikala-prioriteringar.googlecode.com/svn/wiki/images/schema.png
